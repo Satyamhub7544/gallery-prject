@@ -1,0 +1,26 @@
+.title{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(53, 53, 53);
+    padding: 10px;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+
+}
+
+.tools{
+    padding-right: 10px;
+}
+
+ul{
+
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 1rem;
+
+
+}
